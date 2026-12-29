@@ -1,0 +1,256 @@
+/* Mobile-First Touch & Phone Viewport Polish */
+button,
+input,
+[role="tab"] {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.app-shell {
+  padding-top: max(12px, env(safe-area-inset-top));
+  padding-bottom: max(64px, calc(56px + env(safe-area-inset-bottom)));
+}
+
+@media (max-width: 640px) {
+  .app-shell {
+    padding: max(10px, env(safe-area-inset-top)) 10px max(72px, calc(64px + env(safe-area-inset-bottom)));
+  }
+
+  .level-screen,
+  .game-screen,
+  .summary-screen {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .hero-kicker {
+    font-size: 0.64rem;
+    padding: 4px 10px;
+    letter-spacing: 0.06em;
+  }
+
+  .hero-title {
+    font-size: 2.7rem;
+  }
+
+  .hero-subtitle {
+    font-size: 0.86rem;
+    line-height: 1.35;
+  }
+
+  .playstyle-bar {
+    gap: 6px;
+  }
+
+  .playstyle-pill {
+    font-size: 0.68rem;
+    padding: 6px 9px;
+  }
+
+  .mode-switcher {
+    gap: 8px;
+    width: 100%;
+  }
+
+  .mode-tab {
+    flex: 1 1 44%;
+    padding: 8px 10px;
+    gap: 8px;
+  }
+
+  .mode-tab-title {
+    font-size: 1.05rem;
+  }
+
+  .mode-tab-sub {
+    font-size: 0.64rem;
+  }
+
+  .rules-strip {
+    gap: 6px;
+    margin-bottom: 12px;
+  }
+
+  .rule-chip {
+    font-size: 0.72rem;
+    padding: 5px 8px;
+  }
+
+  /* 2-column level grid on phones so all 5 levels fit cleanly */
+  .levels-grid-5 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .levels-grid-5 .level-card,
+  .levels-grid-5 .level-card:nth-child(4) {
+    grid-column: span 1;
+  }
+
+  .levels-grid-5 .level-card:nth-child(5) {
+    grid-column: span 2;
+  }
+
+  .levels-grid-5 .level-name {
+    font-size: 1.35rem;
+  }
+
+  .levels-grid-5 .level-desc {
+    font-size: 0.74rem;
+  }
+
+  .levels-grid-5 .level-card-footer {
+    padding: 7px 10px;
+  }
+
+  .best-score-tag {
+    font-size: 0.66rem;
+  }
+
+  .play-cta {
+    font-size: 0.72rem;
+    padding: 4px 8px;
+  }
+
+  /* Game Screen on Phone */
+  .game-screen {
+    width: 100%;
+    min-height: calc(100dvh - 82px);
+  }
+
+  .game-topbar {
+    gap: 6px;
+  }
+
+  .btn-back,
+  .score-pill {
+    padding: 6px 10px;
+    font-size: 0.76rem;
+  }
+
+  .topbar-center {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .mode-badge-mini,
+  .level-pill,
+  .round-counter,
+  .streak-pill {
+    font-size: 0.68rem;
+    padding: 4px 8px;
+  }
+
+  .pixel-stage-wrapper {
+    padding: 10px;
+    border-radius: 16px;
+  }
+
+  .manga-viewport {
+    max-width: 100%;
+    max-height: 40dvh;
+  }
+
+  .controls-panel-wide {
+    padding: 10px 12px;
+  }
+
+  .search-input {
+    font-size: 0.88rem;
+    padding: 10px 0;
+  }
+
+  .btn-guess {
+    padding: 10px 12px;
+    font-size: 0.8rem;
+  }
+
+  .btn-skip-inline {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 0.8rem;
+  }
+
+  /* Authentic Wordle on 360px-430px phones */
+  .auth-wordle-wrap {
+    padding: 10px;
+    gap: 8px;
+  }
+
+  .auth-wordle-badge {
+    font-size: 0.66rem;
+    padding: 4px 9px;
+  }
+
+  .auth-wordle-legend {
+    font-size: 0.64rem;
+    gap: 5px;
+  }
+
+  .auth-wordle-grid {
+    gap: 5px;
+  }
+
+  .auth-wordle-row {
+    gap: 5px;
+  }
+
+  .auth-wordle-tile {
+    font-size: 1.35rem;
+    border-width: 2.5px;
+    border-radius: 8px;
+    max-height: 44px;
+  }
+
+  .auth-wordle-keyboard {
+    gap: 4px;
+  }
+
+  .kb-row {
+    gap: 4px;
+  }
+
+  .kb-key {
+    height: 40px;
+    font-size: 0.76rem;
+    border-radius: 7px;
+    border-width: 2px;
+    box-shadow: 1.5px 1.5px 0 var(--ink);
+  }
+
+  .kb-key.is-wide {
+    font-size: 0.64rem;
+  }
+
+  .wordle-bottom-bar {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .wordle-bottom-tip {
+    font-size: 0.7rem;
+    text-align: center;
+  }
+
+  .floating-controls {
+    bottom: max(10px, env(safe-area-inset-bottom));
+    right: 10px;
+    gap: 6px;
+  }
+
+  .theme-toggle-fab,
+  .sound-toggle-fab {
+    padding: 6px 10px;
+    font-size: 0.7rem;
+  }
+
+  .mp-scoreboard-strip {
+    flex-wrap: wrap;
+    gap: 6px;
+    font-size: 0.7rem;
+    padding: 6px 8px;
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "PIXEL ANIME",
+  "short_name": "PIXEL ANIME",
+  "description": "Guess the anime & character from 1 pixel, pixelate reveal, clue deduction, and Anime Wordle!",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#4890AD",
+  "theme_color": "#231719",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

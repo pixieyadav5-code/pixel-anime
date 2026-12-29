@@ -1,0 +1,2655 @@
+[
+  {
+    "id": 127691,
+    "level": "newbie",
+    "titleEnglish": "Satoru Gojou",
+    "titleRomaji": "JUJUTSU KAISEN",
+    "synonyms": [
+      "Satoru Gojo"
+    ],
+    "year": null,
+    "genres": [
+      "JUJUTSU KAISEN"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/127691.jpg"
+  },
+  {
+    "id": 45627,
+    "level": "newbie",
+    "titleEnglish": "Levi",
+    "titleRomaji": "Attack on Titan",
+    "synonyms": [
+      "Captain Levi",
+      "Humanity's Strongest Soldier"
+    ],
+    "year": null,
+    "genres": [
+      "Attack on Titan"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/45627.jpg"
+  },
+  {
+    "id": 40,
+    "level": "newbie",
+    "titleEnglish": "Luffy Monkey",
+    "titleRomaji": "ONE PIECE",
+    "synonyms": [
+      "Straw Hat",
+      "Straw",
+      "Straw Hat Luffy",
+      "Lucy"
+    ],
+    "year": null,
+    "genres": [
+      "ONE PIECE"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/40.jpg"
+  },
+  {
+    "id": 27,
+    "level": "newbie",
+    "titleEnglish": "Killua Zoldyck",
+    "titleRomaji": "Hunter x Hunter (2011)",
+    "synonyms": [
+      "Kill",
+      "Kil",
+      "Evans"
+    ],
+    "year": null,
+    "genres": [
+      "Hunter x Hunter (2011)"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/27.jpg"
+  },
+  {
+    "id": 40882,
+    "level": "newbie",
+    "titleEnglish": "Eren Yeager",
+    "titleRomaji": "Attack on Titan",
+    "synonyms": [
+      "Eren Jaeger",
+      "Suicidal Maniac"
+    ],
+    "year": null,
+    "genres": [
+      "Attack on Titan"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/40882.jpg"
+  },
+  {
+    "id": 62,
+    "level": "newbie",
+    "titleEnglish": "Zoro Roronoa",
+    "titleRomaji": "ONE PIECE",
+    "synonyms": [
+      "Zolo",
+      "Pirate Hunter",
+      "Marimo Head",
+      "Mr. Bushido"
+    ],
+    "year": null,
+    "genres": [
+      "ONE PIECE"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/62.jpg"
+  },
+  {
+    "id": 417,
+    "level": "newbie",
+    "titleEnglish": "Lelouch Lamperouge",
+    "titleRomaji": "Code Geass: Lelouch of the Rebellion",
+    "synonyms": [
+      "Lulu",
+      "Zero",
+      "King of Elevens",
+      "The Demon"
+    ],
+    "year": null,
+    "genres": [
+      "Code Geass: Lelouch of the Rebellion"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/417.jpg"
+  },
+  {
+    "id": 71,
+    "level": "newbie",
+    "titleEnglish": "L Lawliet",
+    "titleRomaji": "Death Note",
+    "synonyms": [
+      "Ryuga Hideki",
+      "Ryuzaki",
+      "Eraldo Coil",
+      "Deneuve"
+    ],
+    "year": null,
+    "genres": [
+      "Death Note"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/71.jpg"
+  },
+  {
+    "id": 88572,
+    "level": "newbie",
+    "titleEnglish": "Emilia",
+    "titleRomaji": "Re:ZERO -Starting Life in Another World-",
+    "synonyms": [
+      "Satella",
+      "Lia",
+      "Emilia-tan",
+      "Witch of Glaciation"
+    ],
+    "year": null,
+    "genres": [
+      "Re:ZERO -Starting Life in Another World-"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/88572.jpg"
+  },
+  {
+    "id": 87275,
+    "level": "newbie",
+    "titleEnglish": "Ken Kaneki",
+    "titleRomaji": "Tokyo Ghoul",
+    "synonyms": [
+      "Eyepatch",
+      "Kane-yan",
+      "Kanekichi"
+    ],
+    "year": null,
+    "genres": [
+      "Tokyo Ghoul"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/87275.jpg"
+  },
+  {
+    "id": 40881,
+    "level": "newbie",
+    "titleEnglish": "Mikasa Ackerman",
+    "titleRomaji": "Attack on Titan",
+    "synonyms": [],
+    "year": null,
+    "genres": [
+      "Attack on Titan"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/40881.jpg"
+  },
+  {
+    "id": 89334,
+    "level": "newbie",
+    "titleEnglish": "Arataka Reigen",
+    "titleRomaji": "Mob Psycho 100",
+    "synonyms": [
+      "The Century's Greatest Psychic",
+      "Master"
+    ],
+    "year": null,
+    "genres": [
+      "Mob Psycho 100"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/89334.jpg"
+  },
+  {
+    "id": 422,
+    "level": "newbie",
+    "titleEnglish": "Guts",
+    "titleRomaji": "Berserk",
+    "synonyms": [
+      "The Black Swordsman",
+      "Hundred Man Slayer",
+      "Heartless Swordsman",
+      "Struggler"
+    ],
+    "year": null,
+    "genres": [
+      "Berserk"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/422.jpg"
+  },
+  {
+    "id": 126824,
+    "level": "newbie",
+    "titleEnglish": "Maomao",
+    "titleRomaji": "The Apothecary Diaries",
+    "synonyms": [
+      "Shaomao",
+      "Xiaomao"
+    ],
+    "year": null,
+    "genres": [
+      "The Apothecary Diaries"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/126824.jpg"
+  },
+  {
+    "id": 176754,
+    "level": "newbie",
+    "titleEnglish": "Frieren",
+    "titleRomaji": "Frieren: Beyond Journey’s End",
+    "synonyms": [
+      "Frieren the Slayer"
+    ],
+    "year": null,
+    "genres": [
+      "Frieren: Beyond Journey’s End"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/176754.jpg"
+  },
+  {
+    "id": 34470,
+    "level": "newbie",
+    "titleEnglish": "Kurisu Makise",
+    "titleRomaji": "Steins;Gate",
+    "synonyms": [
+      "Christina",
+      "Assistant",
+      "American Virgin",
+      "Perverted Genius Girl"
+    ],
+    "year": null,
+    "genres": [
+      "Steins;Gate"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/34470.jpg"
+  },
+  {
+    "id": 10138,
+    "level": "newbie",
+    "titleEnglish": "Thorfinn Karlsefni",
+    "titleRomaji": "Vinland Saga",
+    "synonyms": [
+      "Thorsson"
+    ],
+    "year": null,
+    "genres": [
+      "Vinland Saga"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/10138.jpg"
+  },
+  {
+    "id": 14,
+    "level": "newbie",
+    "titleEnglish": "Itachi Uchiha",
+    "titleRomaji": "Naruto",
+    "synonyms": [
+      "Itachi of the Sharingan"
+    ],
+    "year": null,
+    "genres": [
+      "Naruto"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/14.jpg"
+  },
+  {
+    "id": 137080,
+    "level": "newbie",
+    "titleEnglish": "Makima",
+    "titleRomaji": "Chainsaw Man",
+    "synonyms": [],
+    "year": null,
+    "genres": [
+      "Chainsaw Man"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/137080.jpg"
+  },
+  {
+    "id": 85,
+    "level": "newbie",
+    "titleEnglish": "Kakashi Hatake",
+    "titleRomaji": "Naruto",
+    "synonyms": [
+      "The Copy Ninja",
+      "Kakashi of the Sharingan",
+      "Sukea"
+    ],
+    "year": null,
+    "genres": [
+      "Naruto"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/85.jpg"
+  },
+  {
+    "id": 127212,
+    "level": "newbie",
+    "titleEnglish": "Yuuji Itadori",
+    "titleRomaji": "JUJUTSU KAISEN",
+    "synonyms": [
+      "Sukuna's Vessel",
+      "The Tiger of West Junior High"
+    ],
+    "year": null,
+    "genres": [
+      "JUJUTSU KAISEN"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/127212.jpg"
+  },
+  {
+    "id": 127222,
+    "level": "newbie",
+    "titleEnglish": "Mai Sakurajima",
+    "titleRomaji": "Rascal Does Not Dream of Bunny Girl Senpai",
+    "synonyms": [],
+    "year": null,
+    "genres": [
+      "Rascal Does Not Dream of Bunny Girl Senpai"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/127222.jpg"
+  },
+  {
+    "id": 35252,
+    "level": "newbie",
+    "titleEnglish": "Rintarou Okabe",
+    "titleRomaji": "Steins;Gate",
+    "synonyms": [
+      "Rintaro",
+      "Mad Scientist",
+      "Lintahlo",
+      "M3"
+    ],
+    "year": null,
+    "genres": [
+      "Steins;Gate"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/35252.jpg"
+  },
+  {
+    "id": 28,
+    "level": "newbie",
+    "titleEnglish": "Kurapika",
+    "titleRomaji": "Hunter x Hunter (2011)",
+    "synonyms": [
+      "Chain User",
+      "Chain Bastard"
+    ],
+    "year": null,
+    "genres": [
+      "Hunter x Hunter (2011)"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/28.jpg"
+  },
+  {
+    "id": 130102,
+    "level": "newbie",
+    "titleEnglish": "Denji",
+    "titleRomaji": "Chainsaw Man",
+    "synonyms": [
+      "Chainsaw Devil",
+      "Lord Chainsaw",
+      "Chainsaw Kid",
+      "Red Chainsaw Man"
+    ],
+    "year": null,
+    "genres": [
+      "Chainsaw Man"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/130102.jpg"
+  },
+  {
+    "id": 80,
+    "level": "newbie",
+    "titleEnglish": "Light Yagami",
+    "titleRomaji": "Death Note",
+    "synonyms": [
+      "Kira",
+      "Light Asahi",
+      "God"
+    ],
+    "year": null,
+    "genres": [
+      "Death Note"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/80.jpg"
+  },
+  {
+    "id": 90169,
+    "level": "newbie",
+    "titleEnglish": "Violet Evergarden",
+    "titleRomaji": "Violet Evergarden",
+    "synonyms": [
+      "Auto Memories Doll",
+      "Leidenschaftlich's Soldier Maiden",
+      "Vi"
+    ],
+    "year": null,
+    "genres": [
+      "Violet Evergarden"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/90169.jpg"
+  },
+  {
+    "id": 137079,
+    "level": "newbie",
+    "titleEnglish": "Power",
+    "titleRomaji": "Chainsaw Man",
+    "synonyms": [
+      "Blood Fiend",
+      "Powy",
+      "Number One"
+    ],
+    "year": null,
+    "genres": [
+      "Chainsaw Man"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/137079.jpg"
+  },
+  {
+    "id": 120649,
+    "level": "newbie",
+    "titleEnglish": "Kaguya Shinomiya",
+    "titleRomaji": "Kaguya-sama: Love is War",
+    "synonyms": [
+      "Muscle Queen",
+      "Auntie",
+      "Princess",
+      "Demon"
+    ],
+    "year": null,
+    "genres": [
+      "Kaguya-sama: Love is War"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/120649.jpg"
+  },
+  {
+    "id": 89616,
+    "level": "newbie",
+    "titleEnglish": "Shigeo Kageyama",
+    "titleRomaji": "Mob Psycho 100",
+    "synonyms": [
+      "White T Poison",
+      "Shige",
+      "Shadow Leader"
+    ],
+    "year": null,
+    "genres": [
+      "Mob Psycho 100"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/89616.jpg"
+  },
+  {
+    "id": 11,
+    "level": "newbie",
+    "titleEnglish": "Edward Elric",
+    "titleRomaji": "Fullmetal Alchemist: Brotherhood",
+    "synonyms": [
+      "Ed",
+      "Fullmetal Alchemist",
+      "Pipsqueak",
+      "Little Red Runt"
+    ],
+    "year": null,
+    "genres": [
+      "Fullmetal Alchemist: Brotherhood"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/11.jpg"
+  },
+  {
+    "id": 17,
+    "level": "newbie",
+    "titleEnglish": "Naruto Uzumaki",
+    "titleRomaji": "Naruto",
+    "synonyms": [
+      "Nine-Tails Jinchuuriki",
+      "The Show-Off",
+      "Number One Unpredictable",
+      "Noisy Ninja"
+    ],
+    "year": null,
+    "genres": [
+      "Naruto"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/17.jpg"
+  },
+  {
+    "id": 126071,
+    "level": "newbie",
+    "titleEnglish": "Tanjirou Kamado",
+    "titleRomaji": "Demon Slayer: Kimetsu no Yaiba",
+    "synonyms": [
+      "Gonpachiro Kamaboko",
+      "Monjiro",
+      "Santaro",
+      "Kentaro"
+    ],
+    "year": null,
+    "genres": [
+      "Demon Slayer: Kimetsu no Yaiba"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/126071.jpg"
+  },
+  {
+    "id": 89220,
+    "level": "casual",
+    "titleEnglish": "Shouto Todoroki",
+    "titleRomaji": "My Hero Academia",
+    "synonyms": [
+      "Shoto Todoroki",
+      "Half-and-Half",
+      "Icy-Hot"
+    ],
+    "year": null,
+    "genres": [
+      "My Hero Academia"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/89220.jpg"
+  },
+  {
+    "id": 126635,
+    "level": "casual",
+    "titleEnglish": "Megumi Fushiguro",
+    "titleRomaji": "JUJUTSU KAISEN",
+    "synonyms": [
+      "Sea Urchin Head"
+    ],
+    "year": null,
+    "genres": [
+      "JUJUTSU KAISEN"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/126635.jpg"
+  },
+  {
+    "id": 500,
+    "level": "casual",
+    "titleEnglish": "Sakura Matou",
+    "titleRomaji": "Fate/Zero",
+    "synonyms": [],
+    "year": null,
+    "genres": [
+      "Fate/Zero"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/500.jpg"
+  },
+  {
+    "id": 88892,
+    "level": "casual",
+    "titleEnglish": "Katsuki Bakugou",
+    "titleRomaji": "My Hero Academia",
+    "synonyms": [
+      "Katsuki Bakugo"
+    ],
+    "year": null,
+    "genres": [
+      "My Hero Academia"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/88892.jpg"
+  },
+  {
+    "id": 133676,
+    "level": "casual",
+    "titleEnglish": "Marin Kitagawa",
+    "titleRomaji": "My Dress-Up Darling",
+    "synonyms": [],
+    "year": null,
+    "genres": [
+      "My Dress-Up Darling"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/133676.jpg"
+  },
+  {
+    "id": 6356,
+    "level": "casual",
+    "titleEnglish": "Joseph Joestar",
+    "titleRomaji": "JoJo's Bizarre Adventure (TV)",
+    "synonyms": [
+      "JoJo",
+      "Josef Joestar",
+      "Mr. Joestar",
+      "Old Man"
+    ],
+    "year": null,
+    "genres": [
+      "JoJo's Bizarre Adventure (TV)"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/6356.jpg"
+  },
+  {
+    "id": 89361,
+    "level": "casual",
+    "titleEnglish": "Megumin",
+    "titleRomaji": "KONOSUBA -God's blessing on this wonderful world!",
+    "synonyms": [
+      "Crazy Explosion Girl",
+      "Psycho Girl"
+    ],
+    "year": null,
+    "genres": [
+      "KONOSUBA -God's blessing on this wonderful world!"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/89361.jpg"
+  },
+  {
+    "id": 13020,
+    "level": "casual",
+    "titleEnglish": "Askeladd",
+    "titleRomaji": "Vinland Saga",
+    "synonyms": [],
+    "year": null,
+    "genres": [
+      "Vinland Saga"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/13020.jpg"
+  },
+  {
+    "id": 88575,
+    "level": "casual",
+    "titleEnglish": "Rem",
+    "titleRomaji": "Re:ZERO -Starting Life in Another World-",
+    "synonyms": [
+      "Rem-rin"
+    ],
+    "year": null,
+    "genres": [
+      "Re:ZERO -Starting Life in Another World-"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/88575.jpg"
+  },
+  {
+    "id": 89198,
+    "level": "casual",
+    "titleEnglish": "Osamu Dazai",
+    "titleRomaji": "Bungo Stray Dogs",
+    "synonyms": [
+      "Mackerel",
+      "Bandage Wasting Device"
+    ],
+    "year": null,
+    "genres": [
+      "Bungo Stray Dogs"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/89198.jpg"
+  },
+  {
+    "id": 88573,
+    "level": "casual",
+    "titleEnglish": "Subaru Natsuki",
+    "titleRomaji": "Re:ZERO -Starting Life in Another World-",
+    "synonyms": [
+      "Barusu",
+      "Lolimancer",
+      "Young Su",
+      "Baru"
+    ],
+    "year": null,
+    "genres": [
+      "Re:ZERO -Starting Life in Another World-"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/88573.jpg"
+  },
+  {
+    "id": 121103,
+    "level": "casual",
+    "titleEnglish": "Chika Fujiwara",
+    "titleRomaji": "Kaguya-sama: Love is War",
+    "synonyms": [
+      "Subject F",
+      "Love Detective Chika",
+      "Fortune Teller Chika",
+      "Secretary Fujiwara"
+    ],
+    "year": null,
+    "genres": [
+      "Kaguya-sama: Love is War"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/121103.jpg"
+  },
+  {
+    "id": 672,
+    "level": "casual",
+    "titleEnglish": "Gintoki Sakata",
+    "titleRomaji": "Gintama",
+    "synonyms": [
+      "Yorozuya",
+      "Mr. Odd Jobs",
+      "Shiroyasha",
+      "Gin"
+    ],
+    "year": null,
+    "genres": [
+      "Gintama"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/672.jpg"
+  },
+  {
+    "id": 126375,
+    "level": "casual",
+    "titleEnglish": "Itsuki Nakano",
+    "titleRomaji": "The Quintessential Quintuplets",
+    "synonyms": [],
+    "year": null,
+    "genres": [
+      "The Quintessential Quintuplets"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/126375.jpg"
+  },
+  {
+    "id": 30,
+    "level": "casual",
+    "titleEnglish": "Gon Freecss",
+    "titleRomaji": "Hunter x Hunter (2011)",
+    "synonyms": [],
+    "year": null,
+    "genres": [
+      "Hunter x Hunter (2011)"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/30.jpg"
+  },
+  {
+    "id": 124382,
+    "level": "casual",
+    "titleEnglish": "Ichigo",
+    "titleRomaji": "DARLING in the FRANXX",
+    "synonyms": [
+      "015"
+    ],
+    "year": null,
+    "genres": [
+      "DARLING in the FRANXX"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/124382.jpg"
+  },
+  {
+    "id": 123212,
+    "level": "casual",
+    "titleEnglish": "Kiyotaka Ayanokouji",
+    "titleRomaji": "Classroom of the Elite",
+    "synonyms": [
+      "Argos-4",
+      "Ayanokoji",
+      "Aya-non",
+      "Kiyo-pon"
+    ],
+    "year": null,
+    "genres": [
+      "Classroom of the Elite"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/123212.jpg"
+  },
+  {
+    "id": 124142,
+    "level": "casual",
+    "titleEnglish": "Senkuu Ishigami",
+    "titleRomaji": "Dr. STONE",
+    "synonyms": [
+      "Sorcerer",
+      "Sorcerer Gentleman",
+      "Professor Senku",
+      "String bean"
+    ],
+    "year": null,
+    "genres": [
+      "Dr. STONE"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/124142.jpg"
+  },
+  {
+    "id": 305,
+    "level": "casual",
+    "titleEnglish": "Sanji",
+    "titleRomaji": "ONE PIECE",
+    "synonyms": [
+      "Black Leg",
+      "Mr. Prince",
+      "Love Cook",
+      "Ero Cook"
+    ],
+    "year": null,
+    "genres": [
+      "ONE PIECE"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/305.jpg"
+  },
+  {
+    "id": 73935,
+    "level": "casual",
+    "titleEnglish": "Saitama",
+    "titleRomaji": "One-Punch Man",
+    "synonyms": [
+      "One Punch Man",
+      "Bald Cape",
+      "Caped Baldy"
+    ],
+    "year": null,
+    "genres": [
+      "One-Punch Man"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/73935.jpg"
+  },
+  {
+    "id": 127518,
+    "level": "casual",
+    "titleEnglish": "Nezuko Kamado",
+    "titleRomaji": "Demon Slayer: Kimetsu no Yaiba",
+    "synonyms": [],
+    "year": null,
+    "genres": [
+      "Demon Slayer: Kimetsu no Yaiba"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/127518.jpg"
+  },
+  {
+    "id": 90107,
+    "level": "casual",
+    "titleEnglish": "Kusuo Saiki",
+    "titleRomaji": "Assassination Classroom Second Season",
+    "synonyms": [
+      "Kuu",
+      "Kusuko",
+      "Kuriko",
+      "Cyborg Sodaman Mark II"
+    ],
+    "year": null,
+    "genres": [
+      "Assassination Classroom Second Season"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/90107.jpg"
+  },
+  {
+    "id": 124381,
+    "level": "casual",
+    "titleEnglish": "Zero Two",
+    "titleRomaji": "DARLING in the FRANXX",
+    "synonyms": [
+      "Code:002",
+      "9' Iota"
+    ],
+    "year": null,
+    "genres": [
+      "DARLING in the FRANXX"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/124381.jpg"
+  },
+  {
+    "id": 129130,
+    "level": "casual",
+    "titleEnglish": "Inosuke Hashibira",
+    "titleRomaji": "Demon Slayer: Kimetsu no Yaiba",
+    "synonyms": [
+      "Svinosuke",
+      "Inoko",
+      "The Boar"
+    ],
+    "year": null,
+    "genres": [
+      "Demon Slayer: Kimetsu no Yaiba"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/129130.jpg"
+  },
+  {
+    "id": 125886,
+    "level": "casual",
+    "titleEnglish": "Miko Iino",
+    "titleRomaji": "Kaguya-sama: Love is War",
+    "synonyms": [],
+    "year": null,
+    "genres": [
+      "Kaguya-sama: Love is War"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/125886.jpg"
+  },
+  {
+    "id": 89028,
+    "level": "casual",
+    "titleEnglish": "Izuku Midoriya",
+    "titleRomaji": "My Hero Academia",
+    "synonyms": [
+      "Young Midoriya"
+    ],
+    "year": null,
+    "genres": [
+      "My Hero Academia"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/89028.jpg"
+  },
+  {
+    "id": 129928,
+    "level": "casual",
+    "titleEnglish": "Jin-U Seong",
+    "titleRomaji": "Solo Leveling",
+    "synonyms": [
+      "Sung Jin-Woo",
+      "World's Weakest Hunter",
+      "The Weakest Hunter of All Mankind"
+    ],
+    "year": null,
+    "genres": [
+      "Solo Leveling"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/129928.jpg"
+  },
+  {
+    "id": 94,
+    "level": "casual",
+    "titleEnglish": "Asuka Langley Souryuu",
+    "titleRomaji": "Neon Genesis Evangelion",
+    "synonyms": [
+      "Second Child",
+      "Asuka Langley Shikinami",
+      "Princess"
+    ],
+    "year": null,
+    "genres": [
+      "Neon Genesis Evangelion"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/94.jpg"
+  },
+  {
+    "id": 5,
+    "level": "casual",
+    "titleEnglish": "Ichigo Kurosaki",
+    "titleRomaji": "Bleach",
+    "synonyms": [
+      "Ichi-nii",
+      "Substitute Soul Reaper",
+      "Itsygo",
+      "Ryoka Boy"
+    ],
+    "year": null,
+    "genres": [
+      "Bleach"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/5.jpg"
+  },
+  {
+    "id": 137081,
+    "level": "casual",
+    "titleEnglish": "Aki Hayakawa",
+    "titleRomaji": "Chainsaw Man",
+    "synonyms": [
+      "Topknot"
+    ],
+    "year": null,
+    "genres": [
+      "Chainsaw Man"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/137081.jpg"
+  },
+  {
+    "id": 61,
+    "level": "casual",
+    "titleEnglish": "Robin Nico",
+    "titleRomaji": "ONE PIECE",
+    "synonyms": [
+      "Demon Child",
+      "Devil Child",
+      "Miss All Sunday",
+      "Light of the Revolution"
+    ],
+    "year": null,
+    "genres": [
+      "ONE PIECE"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/61.jpg"
+  },
+  {
+    "id": 64769,
+    "level": "casual",
+    "titleEnglish": "Shouyou Hinata",
+    "titleRomaji": "HAIKYU!!",
+    "synonyms": [
+      "Shoyo Hinata",
+      "Shou",
+      "Shorty",
+      "The Strongest Decoy"
+    ],
+    "year": null,
+    "genres": [
+      "HAIKYU!!"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/64769.jpg"
+  },
+  {
+    "id": 66173,
+    "level": "casual",
+    "titleEnglish": "Izumi Miyamura",
+    "titleRomaji": "Horimiya",
+    "synonyms": [
+      "Ikkun",
+      "Konoha",
+      "Isumi"
+    ],
+    "year": null,
+    "genres": [
+      "Horimiya"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/66173.jpg"
+  },
+  {
+    "id": 22037,
+    "level": "twoYear",
+    "titleEnglish": "Hitagi Senjougahara",
+    "titleRomaji": "Bakemonogatari",
+    "synonyms": [
+      "Tsundere-chan",
+      "Gahara-san"
+    ],
+    "year": null,
+    "genres": [
+      "Bakemonogatari"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/22037.jpg"
+  },
+  {
+    "id": 46494,
+    "level": "twoYear",
+    "titleEnglish": "Armin Arlert",
+    "titleRomaji": "Attack on Titan",
+    "synonyms": [
+      "Armin Arlelt"
+    ],
+    "year": null,
+    "genres": [
+      "Attack on Titan"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/46494.jpg"
+  },
+  {
+    "id": 68,
+    "level": "twoYear",
+    "titleEnglish": "Roy Mustang",
+    "titleRomaji": "Fullmetal Alchemist: Brotherhood",
+    "synonyms": [
+      "Flame Alchemist",
+      "Hero of Ishval",
+      "Roy-Boy"
+    ],
+    "year": null,
+    "genres": [
+      "Fullmetal Alchemist: Brotherhood"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/68.jpg"
+  },
+  {
+    "id": 31,
+    "level": "twoYear",
+    "titleEnglish": "Hisoka Morow",
+    "titleRomaji": "Hunter x Hunter (2011)",
+    "synonyms": [
+      "Hisoka Morou",
+      "The Magician",
+      "Grim Reaper"
+    ],
+    "year": null,
+    "genres": [
+      "Hunter x Hunter (2011)"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/31.jpg"
+  },
+  {
+    "id": 121102,
+    "level": "twoYear",
+    "titleEnglish": "Yuu Ishigami",
+    "titleRomaji": "Kaguya-sama: Love is War",
+    "synonyms": [
+      "Captain",
+      "Treasurer Ishigami",
+      "Yu-kun",
+      "Yu-chin"
+    ],
+    "year": null,
+    "genres": [
+      "Kaguya-sama: Love is War"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/121102.jpg"
+  },
+  {
+    "id": 71121,
+    "level": "twoYear",
+    "titleEnglish": "Hange Zoe",
+    "titleRomaji": "Attack on Titan",
+    "synonyms": [
+      "Hanji",
+      "Hans"
+    ],
+    "year": null,
+    "genres": [
+      "Attack on Titan"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/71121.jpg"
+  },
+  {
+    "id": 138102,
+    "level": "twoYear",
+    "titleEnglish": "Yor Forger",
+    "titleRomaji": "SPY x FAMILY",
+    "synonyms": [
+      "Thorn Princess",
+      "Yorticia",
+      "Tornprinsessa"
+    ],
+    "year": null,
+    "genres": [
+      "SPY x FAMILY"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/138102.jpg"
+  },
+  {
+    "id": 1,
+    "level": "twoYear",
+    "titleEnglish": "Spike Spiegel",
+    "titleRomaji": "Cowboy Bebop",
+    "synonyms": [
+      "Spike Spike",
+      "Swimming Bird"
+    ],
+    "year": null,
+    "genres": [
+      "Cowboy Bebop"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/1.jpg"
+  },
+  {
+    "id": 4003,
+    "level": "twoYear",
+    "titleEnglish": "Joutarou Kuujou",
+    "titleRomaji": "JoJo's Bizarre Adventure (TV)",
+    "synonyms": [
+      "JoJo",
+      "Qtaro",
+      "Professor Kuujou",
+      "Jotaro Kujo"
+    ],
+    "year": null,
+    "genres": [
+      "JoJo's Bizarre Adventure (TV)"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/4003.jpg"
+  },
+  {
+    "id": 129131,
+    "level": "twoYear",
+    "titleEnglish": "Zenitsu Agatsuma",
+    "titleRomaji": "Demon Slayer: Kimetsu no Yaiba",
+    "synonyms": [],
+    "year": null,
+    "genres": [
+      "Demon Slayer: Kimetsu no Yaiba"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/129131.jpg"
+  },
+  {
+    "id": 133704,
+    "level": "twoYear",
+    "titleEnglish": "Kento Nanami",
+    "titleRomaji": "JUJUTSU KAISEN",
+    "synonyms": [
+      "Nanamin",
+      "7:3 Sorcerer"
+    ],
+    "year": null,
+    "genres": [
+      "JUJUTSU KAISEN"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/133704.jpg"
+  },
+  {
+    "id": 23602,
+    "level": "twoYear",
+    "titleEnglish": "Shinobu Oshino",
+    "titleRomaji": "Bakemonogatari",
+    "synonyms": [
+      "Beautiful Princess",
+      "Acerola",
+      "Laura"
+    ],
+    "year": null,
+    "genres": [
+      "Bakemonogatari"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/23602.jpg"
+  },
+  {
+    "id": 13,
+    "level": "twoYear",
+    "titleEnglish": "Sasuke Uchiha",
+    "titleRomaji": "Naruto",
+    "synonyms": [
+      "The Uchiha Survivor",
+      "The Last Uchiha",
+      "Sasuke of the Sharingan"
+    ],
+    "year": null,
+    "genres": [
+      "Naruto"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/13.jpg"
+  },
+  {
+    "id": 133700,
+    "level": "twoYear",
+    "titleEnglish": "Nobara Kugisaki",
+    "titleRomaji": "JUJUTSU KAISEN",
+    "synonyms": [],
+    "year": null,
+    "genres": [
+      "JUJUTSU KAISEN"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/133700.jpg"
+  },
+  {
+    "id": 123962,
+    "level": "twoYear",
+    "titleEnglish": "Rimuru Tempest",
+    "titleRomaji": "That Time I Got Reincarnated as a Slime",
+    "synonyms": [
+      "Slime-san",
+      "Sensei",
+      "Milord",
+      "Ruler of Monsters"
+    ],
+    "year": null,
+    "genres": [
+      "That Time I Got Reincarnated as a Slime"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/123962.jpg"
+  },
+  {
+    "id": 138100,
+    "level": "twoYear",
+    "titleEnglish": "Anya Forger",
+    "titleRomaji": "SPY x FAMILY",
+    "synonyms": [
+      "Test Subject 007",
+      "Anya Williams",
+      "Anya Levski",
+      "Anya Roche"
+    ],
+    "year": null,
+    "genres": [
+      "SPY x FAMILY"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/138100.jpg"
+  },
+  {
+    "id": 46496,
+    "level": "twoYear",
+    "titleEnglish": "Erwin Smith",
+    "titleRomaji": "Attack on Titan",
+    "synonyms": [
+      "Eyebrow"
+    ],
+    "year": null,
+    "genres": [
+      "Attack on Titan"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/46496.jpg"
+  },
+  {
+    "id": 134167,
+    "level": "twoYear",
+    "titleEnglish": "Maki Zenin",
+    "titleRomaji": "JUJUTSU KAISEN",
+    "synonyms": [
+      "Miss Zenin"
+    ],
+    "year": null,
+    "genres": [
+      "JUJUTSU KAISEN"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/134167.jpg"
+  },
+  {
+    "id": 64771,
+    "level": "twoYear",
+    "titleEnglish": "Tobio Kageyama",
+    "titleRomaji": "HAIKYU!!",
+    "synonyms": [
+      "King of the Court",
+      "Kageyama the Kalm",
+      "Bakageyama",
+      "Bateyama-kun"
+    ],
+    "year": null,
+    "genres": [
+      "HAIKYU!!"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/64771.jpg"
+  },
+  {
+    "id": 84677,
+    "level": "twoYear",
+    "titleEnglish": "Yato",
+    "titleRomaji": "Noragami",
+    "synonyms": [
+      "Yatty",
+      "Amagiri no Mikoto",
+      "Jersey",
+      "Drippy"
+    ],
+    "year": null,
+    "genres": [
+      "Noragami"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/84677.jpg"
+  },
+  {
+    "id": 130050,
+    "level": "twoYear",
+    "titleEnglish": "Giyuu Tomioka",
+    "titleRomaji": "Demon Slayer: Kimetsu no Yaiba",
+    "synonyms": [
+      "Water Hashira",
+      "Water Pillar",
+      "Half-and-half Haori"
+    ],
+    "year": null,
+    "genres": [
+      "Demon Slayer: Kimetsu no Yaiba"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/130050.jpg"
+  },
+  {
+    "id": 498,
+    "level": "twoYear",
+    "titleEnglish": "Rin Toosaka",
+    "titleRomaji": "Fate/Zero",
+    "synonyms": [
+      "Rin Tohsaka",
+      "Rin Tousaka",
+      "Poppins of July",
+      "Red Devil"
+    ],
+    "year": null,
+    "genres": [
+      "Fate/Zero"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/498.jpg"
+  },
+  {
+    "id": 67065,
+    "level": "twoYear",
+    "titleEnglish": "Hachiman Hikigaya",
+    "titleRomaji": "My Teen Romantic Comedy SNAFU",
+    "synonyms": [
+      "Hikki",
+      "Hikitani",
+      "Hikio",
+      "8man"
+    ],
+    "year": null,
+    "genres": [
+      "My Teen Romantic Comedy SNAFU"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/67065.jpg"
+  },
+  {
+    "id": 257562,
+    "level": "twoYear",
+    "titleEnglish": "Hitori Gotou",
+    "titleRomaji": "BOCCHI THE ROCK!",
+    "synonyms": [
+      "Bocchi-chan",
+      "Hitori Gotoh",
+      "guitarhero"
+    ],
+    "year": null,
+    "genres": [
+      "BOCCHI THE ROCK!"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/257562.jpg"
+  },
+  {
+    "id": 38005,
+    "level": "twoYear",
+    "titleEnglish": "Homura Akemi",
+    "titleRomaji": "Puella Magi Madoka Magica",
+    "synonyms": [],
+    "year": null,
+    "genres": [
+      "Puella Magi Madoka Magica"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/38005.jpg"
+  },
+  {
+    "id": 22036,
+    "level": "twoYear",
+    "titleEnglish": "Koyomi Araragi",
+    "titleRomaji": "Bakemonogatari",
+    "synonyms": [
+      "Arararagi",
+      "Koyomin",
+      "Koyokoyo",
+      "Devil Boy"
+    ],
+    "year": null,
+    "genres": [
+      "Bakemonogatari"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/22036.jpg"
+  },
+  {
+    "id": 133701,
+    "level": "twoYear",
+    "titleEnglish": "Sukuna",
+    "titleRomaji": "JUJUTSU KAISEN",
+    "synonyms": [
+      "Double-Faced Specter",
+      "King of Curses",
+      "Disgraced One",
+      "The Fallen"
+    ],
+    "year": null,
+    "genres": [
+      "JUJUTSU KAISEN"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/133701.jpg"
+  },
+  {
+    "id": 497,
+    "level": "twoYear",
+    "titleEnglish": "Artoria Pendragon",
+    "titleRomaji": "Fate/Zero",
+    "synonyms": [
+      "Altria Pendragon",
+      "King Arthur",
+      "King of Knights",
+      "Blue Saber"
+    ],
+    "year": null,
+    "genres": [
+      "Fate/Zero"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/497.jpg"
+  },
+  {
+    "id": 80243,
+    "level": "twoYear",
+    "titleEnglish": "Shouko Nishimiya",
+    "titleRomaji": "A Silent Voice",
+    "synonyms": [
+      "Shoko",
+      "Shou",
+      "Sho",
+      "Sho-chan"
+    ],
+    "year": null,
+    "genres": [
+      "A Silent Voice"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/80243.jpg"
+  },
+  {
+    "id": 66171,
+    "level": "twoYear",
+    "titleEnglish": "Kyouko Hori",
+    "titleRomaji": "Horimiya",
+    "synonyms": [
+      "Kyon-Kyon",
+      "Kyo-chan",
+      "Honey-san",
+      "Ice Queen"
+    ],
+    "year": null,
+    "genres": [
+      "Horimiya"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/66171.jpg"
+  },
+  {
+    "id": 86,
+    "level": "twoYear",
+    "titleEnglish": "Rei Ayanami",
+    "titleRomaji": "Neon Genesis Evangelion",
+    "synonyms": [
+      "First Child",
+      "Look-alike",
+      "Tentative Name: Rei Ayanami"
+    ],
+    "year": null,
+    "genres": [
+      "Neon Genesis Evangelion"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/86.jpg"
+  },
+  {
+    "id": 188783,
+    "level": "twoYear",
+    "titleEnglish": "Kana Arima",
+    "titleRomaji": "OSHI NO KO",
+    "synonyms": [],
+    "year": null,
+    "genres": [
+      "OSHI NO KO"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/188783.jpg"
+  },
+  {
+    "id": 129571,
+    "level": "twoYear",
+    "titleEnglish": "Yuuta Okkotsu",
+    "titleRomaji": "JUJUTSU KAISEN",
+    "synonyms": [
+      "Yuta Okkotsu"
+    ],
+    "year": null,
+    "genres": [
+      "JUJUTSU KAISEN"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/129571.jpg"
+  },
+  {
+    "id": 129133,
+    "level": "veteran",
+    "titleEnglish": "Kyoujurou Rengoku",
+    "titleRomaji": "Demon Slayer: Kimetsu no Yaiba",
+    "synonyms": [
+      "Flame Hashira",
+      "Flame Pillar",
+      "Googly Eyes"
+    ],
+    "year": null,
+    "genres": [
+      "Demon Slayer: Kimetsu no Yaiba"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/129133.jpg"
+  },
+  {
+    "id": 126373,
+    "level": "veteran",
+    "titleEnglish": "Miku Nakano",
+    "titleRomaji": "The Quintessential Quintuplets",
+    "synonyms": [],
+    "year": null,
+    "genres": [
+      "The Quintessential Quintuplets"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/126373.jpg"
+  },
+  {
+    "id": 89,
+    "level": "veteran",
+    "titleEnglish": "Shinji Ikari",
+    "titleRomaji": "Neon Genesis Evangelion",
+    "synonyms": [
+      "Third Child"
+    ],
+    "year": null,
+    "genres": [
+      "Neon Genesis Evangelion"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/89.jpg"
+  },
+  {
+    "id": 88350,
+    "level": "veteran",
+    "titleEnglish": "Roxy Migurdia",
+    "titleRomaji": "Mushoku Tensei: Jobless Reincarnation",
+    "synonyms": [],
+    "year": null,
+    "genres": [
+      "Mushoku Tensei: Jobless Reincarnation"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/88350.jpg"
+  },
+  {
+    "id": 719,
+    "level": "veteran",
+    "titleEnglish": "Johan Liebert",
+    "titleRomaji": "Monster",
+    "synonyms": [
+      "Liebheart",
+      "Johann",
+      "Michael Reichmann",
+      "Franz Heinau"
+    ],
+    "year": null,
+    "genres": [
+      "Monster"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/719.jpg"
+  },
+  {
+    "id": 1259,
+    "level": "veteran",
+    "titleEnglish": "Misato Katsuragi",
+    "titleRomaji": "Neon Genesis Evangelion",
+    "synonyms": [],
+    "year": null,
+    "genres": [
+      "Neon Genesis Evangelion"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/1259.jpg"
+  },
+  {
+    "id": 80491,
+    "level": "veteran",
+    "titleEnglish": "Shouya Ishida",
+    "titleRomaji": "A Silent Voice",
+    "synonyms": [
+      "Shou",
+      "Yashou",
+      "Sho-Chan",
+      "Cho-ya"
+    ],
+    "year": null,
+    "genres": [
+      "A Silent Voice"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/80491.jpg"
+  },
+  {
+    "id": 124440,
+    "level": "veteran",
+    "titleEnglish": "Yami Sukehiro",
+    "titleRomaji": "Black Clover",
+    "synonyms": [
+      "Destruction God"
+    ],
+    "year": null,
+    "genres": [
+      "Black Clover"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/124440.jpg"
+  },
+  {
+    "id": 1111,
+    "level": "veteran",
+    "titleEnglish": "C.C.",
+    "titleRomaji": "Code Geass: Lelouch of the Rebellion",
+    "synonyms": [
+      "Witch of Britannia",
+      "Gray Witch",
+      "Pizza Girl",
+      "C2"
+    ],
+    "year": null,
+    "genres": [
+      "Code Geass: Lelouch of the Rebellion"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/1111.jpg"
+  },
+  {
+    "id": 67327,
+    "level": "veteran",
+    "titleEnglish": "Yuu Nishinoya",
+    "titleRomaji": "HAIKYU!!",
+    "synonyms": [
+      "Yu",
+      "Noya",
+      "Nishiya",
+      "Karasuno's Guardian God"
+    ],
+    "year": null,
+    "genres": [
+      "HAIKYU!!"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/67327.jpg"
+  },
+  {
+    "id": 127221,
+    "level": "veteran",
+    "titleEnglish": "Sakuta Azusagawa",
+    "titleRomaji": "Rascal Does Not Dream of Bunny Girl Senpai",
+    "synonyms": [],
+    "year": null,
+    "genres": [
+      "Rascal Does Not Dream of Bunny Girl Senpai"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/127221.jpg"
+  },
+  {
+    "id": 71933,
+    "level": "veteran",
+    "titleEnglish": "Karma Akabane",
+    "titleRomaji": "Assassination Classroom",
+    "synonyms": [
+      "Cool 'n' Aloof",
+      "Reddie Redhead",
+      "Mr. Humiliated Failure in The First Semester",
+      "Twisted Twit"
+    ],
+    "year": null,
+    "genres": [
+      "Assassination Classroom"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/71933.jpg"
+  },
+  {
+    "id": 121104,
+    "level": "veteran",
+    "titleEnglish": "Ai Hayasaka",
+    "titleRomaji": "Kaguya-sama: Love is War",
+    "synonyms": [
+      "Haysaca A. Smith",
+      "Haysaca A. Smithee",
+      "Herthaka",
+      "Smithee A."
+    ],
+    "year": null,
+    "genres": [
+      "Kaguya-sama: Love is War"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/121104.jpg"
+  },
+  {
+    "id": 126372,
+    "level": "veteran",
+    "titleEnglish": "Nino Nakano",
+    "titleRomaji": "The Quintessential Quintuplets",
+    "synonyms": [],
+    "year": null,
+    "genres": [
+      "The Quintessential Quintuplets"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/126372.jpg"
+  },
+  {
+    "id": 148740,
+    "level": "veteran",
+    "titleEnglish": "Reze",
+    "titleRomaji": "Chainsaw Man",
+    "synonyms": [
+      "Lady Reze"
+    ],
+    "year": null,
+    "genres": [
+      "Chainsaw Man"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/148740.jpg"
+  },
+  {
+    "id": 209,
+    "level": "veteran",
+    "titleEnglish": "Kyou Souma",
+    "titleRomaji": "Fruits Basket (2019)",
+    "synonyms": [
+      "Kyo Soma",
+      "Kyonkyon",
+      "Kyonkichi",
+      "Kyokyo"
+    ],
+    "year": null,
+    "genres": [
+      "Fruits Basket (2019)"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/209.jpg"
+  },
+  {
+    "id": 11772,
+    "level": "veteran",
+    "titleEnglish": "Gyro Zeppeli",
+    "titleRomaji": "STEEL BALL RUN JoJo's Bizarre Adventure 1st STAGE",
+    "synonyms": [
+      "J.Lo"
+    ],
+    "year": null,
+    "genres": [
+      "STEEL BALL RUN JoJo's Bizarre Adventure 1st STAGE"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/11772.jpg"
+  },
+  {
+    "id": 13767,
+    "level": "veteran",
+    "titleEnglish": "Law Trafalgar",
+    "titleRomaji": "ONE PIECE",
+    "synonyms": [
+      "Surgeon of Death",
+      "Dark Doctor",
+      "Trafal-Guy",
+      "Traffy"
+    ],
+    "year": null,
+    "genres": [
+      "ONE PIECE"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/13767.jpg"
+  },
+  {
+    "id": 36828,
+    "level": "veteran",
+    "titleEnglish": "Asuna Yuuki",
+    "titleRomaji": "Sword Art Online",
+    "synonyms": [],
+    "year": null,
+    "genres": [
+      "Sword Art Online"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/36828.jpg"
+  },
+  {
+    "id": 141061,
+    "level": "veteran",
+    "titleEnglish": "Vladilena Milizé",
+    "titleRomaji": "86 EIGHTY-SIX",
+    "synonyms": [
+      "Lena",
+      "Handler One"
+    ],
+    "year": null,
+    "genres": [
+      "86 EIGHTY-SIX"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/141061.jpg"
+  },
+  {
+    "id": 723,
+    "level": "veteran",
+    "titleEnglish": "Nami",
+    "titleRomaji": "ONE PIECE",
+    "synonyms": [
+      "Cat Burglar",
+      "O-Nami",
+      "Namizo",
+      "Namiland"
+    ],
+    "year": null,
+    "genres": [
+      "ONE PIECE"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/723.jpg"
+  },
+  {
+    "id": 138101,
+    "level": "veteran",
+    "titleEnglish": "Loid Forger",
+    "titleRomaji": "SPY x FAMILY",
+    "synonyms": [
+      "Twilight",
+      "Twain Foney",
+      "Papa",
+      "Roid"
+    ],
+    "year": null,
+    "genres": [
+      "SPY x FAMILY"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/138101.jpg"
+  },
+  {
+    "id": 121724,
+    "level": "veteran",
+    "titleEnglish": "Ray",
+    "titleRomaji": "The Promised Neverland",
+    "synonyms": [
+      "Sleepy Cyclops"
+    ],
+    "year": null,
+    "genres": [
+      "The Promised Neverland"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/121724.jpg"
+  },
+  {
+    "id": 71267,
+    "level": "veteran",
+    "titleEnglish": "Kenma Kozume",
+    "titleRomaji": "HAIKYU!!",
+    "synonyms": [
+      "Kyanma",
+      "Nekoma's Brain",
+      "Pudding Head",
+      "Kodzuken"
+    ],
+    "year": null,
+    "genres": [
+      "HAIKYU!!"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/71267.jpg"
+  },
+  {
+    "id": 123385,
+    "level": "veteran",
+    "titleEnglish": "Phosphophyllite",
+    "titleRomaji": "Land of the Lustrous",
+    "synonyms": [
+      "Phos",
+      "Three-and-a-Half"
+    ],
+    "year": null,
+    "genres": [
+      "Land of the Lustrous"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/123385.jpg"
+  },
+  {
+    "id": 145341,
+    "level": "veteran",
+    "titleEnglish": "Manjirou Sano",
+    "titleRomaji": "Tokyo Revengers",
+    "synonyms": [
+      "Invincible Mikey",
+      "Shrimp",
+      "Michael"
+    ],
+    "year": null,
+    "genres": [
+      "Tokyo Revengers"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/145341.jpg"
+  },
+  {
+    "id": 246,
+    "level": "veteran",
+    "titleEnglish": "Gokuu Son",
+    "titleRomaji": "Dragon Ball Z",
+    "synonyms": [
+      "Goku Son"
+    ],
+    "year": null,
+    "genres": [
+      "Dragon Ball Z"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/246.jpg"
+  },
+  {
+    "id": 157115,
+    "level": "veteran",
+    "titleEnglish": "Toge Inumaki",
+    "titleRomaji": "JUJUTSU KAISEN",
+    "synonyms": [],
+    "year": null,
+    "genres": [
+      "JUJUTSU KAISEN"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/157115.jpg"
+  },
+  {
+    "id": 58,
+    "level": "veteran",
+    "titleEnglish": "Chrollo Lucilfer",
+    "titleRomaji": "Hunter x Hunter (2011)",
+    "synonyms": [
+      "Kuroro Rushirufuru",
+      "Danchou",
+      "Quwrof Wrlccywrlir"
+    ],
+    "year": null,
+    "genres": [
+      "Hunter x Hunter (2011)"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/58.jpg"
+  },
+  {
+    "id": 65643,
+    "level": "veteran",
+    "titleEnglish": "Koro-sensei",
+    "titleRomaji": "Assassination Classroom",
+    "synonyms": [
+      "Prince of the Fateful Eternal Wind",
+      "Octopus of Idiotic Perverted Chicken",
+      "Quiz Show",
+      "Octopus"
+    ],
+    "year": null,
+    "genres": [
+      "Assassination Classroom"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/65643.jpg"
+  },
+  {
+    "id": 67067,
+    "level": "veteran",
+    "titleEnglish": "Yukino Yukinoshita",
+    "titleRomaji": "My Teen Romantic Comedy SNAFU",
+    "synonyms": [
+      "Yukinon"
+    ],
+    "year": null,
+    "genres": [
+      "My Teen Romantic Comedy SNAFU"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/67067.jpg"
+  },
+  {
+    "id": 123285,
+    "level": "veteran",
+    "titleEnglish": "Asta",
+    "titleRomaji": "Black Clover",
+    "synonyms": [
+      "Bakasta"
+    ],
+    "year": null,
+    "genres": [
+      "Black Clover"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/123285.jpg"
+  },
+  {
+    "id": 174873,
+    "level": "veteran",
+    "titleEnglish": "Kurena Kukumila",
+    "titleRomaji": "86 EIGHTY-SIX",
+    "synonyms": [
+      "Gunslinger"
+    ],
+    "year": null,
+    "genres": [
+      "86 EIGHTY-SIX"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/174873.jpg"
+  },
+  {
+    "id": 4004,
+    "level": "dieHard",
+    "titleEnglish": "Dio Brando",
+    "titleRomaji": "JoJo's Bizarre Adventure (TV)",
+    "synonyms": [],
+    "year": null,
+    "genres": [
+      "JoJo's Bizarre Adventure (TV)"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/4004.jpg"
+  },
+  {
+    "id": 154224,
+    "level": "dieHard",
+    "titleEnglish": "Mami Nanami",
+    "titleRomaji": "Rent-a-Girlfriend",
+    "synonyms": [
+      "Maya",
+      "Kaori"
+    ],
+    "year": null,
+    "genres": [
+      "Rent-a-Girlfriend"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/154224.jpg"
+  },
+  {
+    "id": 125659,
+    "level": "dieHard",
+    "titleEnglish": "Gabi Braun",
+    "titleRomaji": "Attack on Titan Final Season",
+    "synonyms": [],
+    "year": null,
+    "genres": [
+      "Attack on Titan Final Season"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/125659.jpg"
+  },
+  {
+    "id": 136070,
+    "level": "dieHard",
+    "titleEnglish": "Shinobu Kochou",
+    "titleRomaji": "Demon Slayer: Kimetsu no Yaiba",
+    "synonyms": [
+      "Insect Hashira",
+      "Insect Pillar"
+    ],
+    "year": null,
+    "genres": [
+      "Demon Slayer: Kimetsu no Yaiba"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/136070.jpg"
+  },
+  {
+    "id": 69411,
+    "level": "dieHard",
+    "titleEnglish": "Kaori Miyazono",
+    "titleRomaji": "Your lie in April",
+    "synonyms": [
+      "Free-spirit"
+    ],
+    "year": null,
+    "genres": [
+      "Your lie in April"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/69411.jpg"
+  },
+  {
+    "id": 71611,
+    "level": "dieHard",
+    "titleEnglish": "Tooru Oikawa",
+    "titleRomaji": "HAIKYU!!",
+    "synonyms": [
+      "Tohru Oikawa",
+      "Grand King",
+      "Hanger-san",
+      "Oikawa the Great"
+    ],
+    "year": null,
+    "genres": [
+      "HAIKYU!!"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/71611.jpg"
+  },
+  {
+    "id": 89364,
+    "level": "dieHard",
+    "titleEnglish": "Kazuma Satou",
+    "titleRomaji": "KONOSUBA -God's blessing on this wonderful world!",
+    "synonyms": [
+      "Kazutrash",
+      "Crapuma"
+    ],
+    "year": null,
+    "genres": [
+      "KONOSUBA -God's blessing on this wonderful world!"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/89364.jpg"
+  },
+  {
+    "id": 13580,
+    "level": "dieHard",
+    "titleEnglish": "Ash Lynx",
+    "titleRomaji": "BANANA FISH",
+    "synonyms": [
+      "Aslan Jade Callenreese"
+    ],
+    "year": null,
+    "genres": [
+      "BANANA FISH"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/13580.jpg"
+  },
+  {
+    "id": 23277,
+    "level": "dieHard",
+    "titleEnglish": "Meruem",
+    "titleRomaji": "Hunter x Hunter (2011)",
+    "synonyms": [
+      "The King"
+    ],
+    "year": null,
+    "genres": [
+      "Hunter x Hunter (2011)"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/23277.jpg"
+  },
+  {
+    "id": 2075,
+    "level": "dieHard",
+    "titleEnglish": "Kamina",
+    "titleRomaji": "Gurren Lagann",
+    "synonyms": [
+      "Fearless Demon Leader",
+      "Aniki (Bro)"
+    ],
+    "year": null,
+    "genres": [
+      "Gurren Lagann"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/2075.jpg"
+  },
+  {
+    "id": 89225,
+    "level": "dieHard",
+    "titleEnglish": "Shouta Aizawa",
+    "titleRomaji": "My Hero Academia",
+    "synonyms": [
+      "Shota Aizawa",
+      "Eraser Head",
+      "Erasure Hero",
+      "Eraser"
+    ],
+    "year": null,
+    "genres": [
+      "My Hero Academia"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/89225.jpg"
+  },
+  {
+    "id": 284157,
+    "level": "dieHard",
+    "titleEnglish": "Lucy",
+    "titleRomaji": "Cyberpunk: Edgerunners",
+    "synonyms": [
+      "Lucyna Kushinada"
+    ],
+    "year": null,
+    "genres": [
+      "Cyberpunk: Edgerunners"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/284157.jpg"
+  },
+  {
+    "id": 121101,
+    "level": "dieHard",
+    "titleEnglish": "Miyuki Shirogane",
+    "titleRomaji": "Kaguya-sama: Love is War",
+    "synonyms": [
+      "Prez",
+      "Myuu"
+    ],
+    "year": null,
+    "genres": [
+      "Kaguya-sama: Love is War"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/121101.jpg"
+  },
+  {
+    "id": 121889,
+    "level": "dieHard",
+    "titleEnglish": "Yumeko Jabami",
+    "titleRomaji": "Kakegurui",
+    "synonyms": [],
+    "year": null,
+    "genres": [
+      "Kakegurui"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/121889.jpg"
+  },
+  {
+    "id": 36765,
+    "level": "dieHard",
+    "titleEnglish": "Kazuto Kirigaya",
+    "titleRomaji": "Sword Art Online",
+    "synonyms": [
+      "The Black Swordsman",
+      "Daddy"
+    ],
+    "year": null,
+    "genres": [
+      "Sword Art Online"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/36765.jpg"
+  },
+  {
+    "id": 207,
+    "level": "dieHard",
+    "titleEnglish": "Tooru Honda",
+    "titleRomaji": "Fruits Basket (2019)",
+    "synonyms": [
+      "Tohru Honda"
+    ],
+    "year": null,
+    "genres": [
+      "Fruits Basket (2019)"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/207.jpg"
+  },
+  {
+    "id": 2072,
+    "level": "dieHard",
+    "titleEnglish": "Ace Portgas",
+    "titleRomaji": "ONE PIECE",
+    "synonyms": [
+      "Fire Fist Ace",
+      "Portgaz D. Ace",
+      "Portgaz D. Trace"
+    ],
+    "year": null,
+    "genres": [
+      "ONE PIECE"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/2072.jpg"
+  },
+  {
+    "id": 13085,
+    "level": "dieHard",
+    "titleEnglish": "Jousuke Higashikata",
+    "titleRomaji": "JoJo's Bizarre Adventure: Diamond is Unbreakable",
+    "synonyms": [
+      "JoJo",
+      "Josuke Higashikata"
+    ],
+    "year": null,
+    "genres": [
+      "JoJo's Bizarre Adventure: Diamond is Unbreakable"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/13085.jpg"
+  },
+  {
+    "id": 128651,
+    "level": "dieHard",
+    "titleEnglish": "Hanako",
+    "titleRomaji": "Toilet-bound Hanako-kun",
+    "synonyms": [],
+    "year": null,
+    "genres": [
+      "Toilet-bound Hanako-kun"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/128651.jpg"
+  },
+  {
+    "id": 183965,
+    "level": "dieHard",
+    "titleEnglish": "Fern",
+    "titleRomaji": "Frieren: Beyond Journey’s End",
+    "synonyms": [],
+    "year": null,
+    "genres": [
+      "Frieren: Beyond Journey’s End"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/183965.jpg"
+  },
+  {
+    "id": 718,
+    "level": "dieHard",
+    "titleEnglish": "Kenzou Tenma",
+    "titleRomaji": "Monster",
+    "synonyms": [
+      "Kenzo Tenma",
+      "Dr. Tenma"
+    ],
+    "year": null,
+    "genres": [
+      "Monster"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/718.jpg"
+  },
+  {
+    "id": 309,
+    "level": "dieHard",
+    "titleEnglish": "Chopper Tony Tony",
+    "titleRomaji": "ONE PIECE",
+    "synonyms": [
+      "Tanuki",
+      "Chopperman",
+      "Cotton Candy Lover",
+      "Racoon Dog"
+    ],
+    "year": null,
+    "genres": [
+      "ONE PIECE"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/309.jpg"
+  },
+  {
+    "id": 507,
+    "level": "dieHard",
+    "titleEnglish": "Howl",
+    "titleRomaji": "Howl‘s Moving Castle",
+    "synonyms": [
+      "Jenkins",
+      "Pendragon"
+    ],
+    "year": null,
+    "genres": [
+      "Howl‘s Moving Castle"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/507.jpg"
+  },
+  {
+    "id": 81929,
+    "level": "dieHard",
+    "titleEnglish": "Tatsumaki",
+    "titleRomaji": "One-Punch Man",
+    "synonyms": [
+      "Terrible Tornado"
+    ],
+    "year": null,
+    "genres": [
+      "One-Punch Man"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/81929.jpg"
+  },
+  {
+    "id": 2007,
+    "level": "dieHard",
+    "titleEnglish": "Shikamaru Nara",
+    "titleRomaji": "Naruto",
+    "synonyms": [],
+    "year": null,
+    "genres": [
+      "Naruto"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/2007.jpg"
+  },
+  {
+    "id": 12064,
+    "level": "dieHard",
+    "titleEnglish": "Taiga Aisaka",
+    "titleRomaji": "Toradora!",
+    "synonyms": [
+      "Palmtop Tiger"
+    ],
+    "year": null,
+    "genres": [
+      "Toradora!"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/12064.jpg"
+  },
+  {
+    "id": 88348,
+    "level": "dieHard",
+    "titleEnglish": "Rudeus Greyrat",
+    "titleRomaji": "Mushoku Tensei: Jobless Reincarnation",
+    "synonyms": [
+      "Quagmire",
+      "Kennel Master",
+      "Shadow Moon Knight"
+    ],
+    "year": null,
+    "genres": [
+      "Mushoku Tensei: Jobless Reincarnation"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/88348.jpg"
+  },
+  {
+    "id": 12055,
+    "level": "dieHard",
+    "titleEnglish": "Yoshikage Kira",
+    "titleRomaji": "JoJo's Bizarre Adventure: Diamond is Unbreakable",
+    "synonyms": [],
+    "year": null,
+    "genres": [
+      "JoJo's Bizarre Adventure: Diamond is Unbreakable"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/12055.jpg"
+  },
+  {
+    "id": 45887,
+    "level": "dieHard",
+    "titleEnglish": "Sasha Blouse",
+    "titleRomaji": "Attack on Titan",
+    "synonyms": [
+      "Sasha Braus",
+      "Potato Girl"
+    ],
+    "year": null,
+    "genres": [
+      "Attack on Titan"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/45887.jpg"
+  },
+  {
+    "id": 87277,
+    "level": "dieHard",
+    "titleEnglish": "Touka Kirishima",
+    "titleRomaji": "Tokyo Ghoul",
+    "synonyms": [
+      "Rabbit"
+    ],
+    "year": null,
+    "genres": [
+      "Tokyo Ghoul"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/87277.jpg"
+  },
+  {
+    "id": 210,
+    "level": "dieHard",
+    "titleEnglish": "Kisuke Urahara",
+    "titleRomaji": "Bleach",
+    "synonyms": [
+      "Mr Hat-And-Clogs"
+    ],
+    "year": null,
+    "genres": [
+      "Bleach"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/210.jpg"
+  },
+  {
+    "id": 424,
+    "level": "dieHard",
+    "titleEnglish": "Griffith",
+    "titleRomaji": "Berserk",
+    "synonyms": [
+      "The White Hawk",
+      "The Hawk of Light",
+      "Falcon of Darkness",
+      "The Absolute"
+    ],
+    "year": null,
+    "genres": [
+      "Berserk"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/424.jpg"
+  },
+  {
+    "id": 133699,
+    "level": "dieHard",
+    "titleEnglish": "Suguru Getou",
+    "titleRomaji": "JUJUTSU KAISEN",
+    "synonyms": [],
+    "year": null,
+    "genres": [
+      "JUJUTSU KAISEN"
+    ],
+    "accentColor": "#00E5FF",
+    "imagePath": "/character-images/133699.jpg"
+  }
+]
