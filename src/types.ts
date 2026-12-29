@@ -66,10 +66,10 @@ export interface InviteItem {
 export type BgThemeId = 'liquid' | 'grid' | 'cream' | 'berry';
 
 export const BG_THEMES: Array<{ id: BgThemeId; label: string; swatch: string }> = [
-  { id: 'liquid', label: 'Liquid Wave', swatch: '#4890AD' },
-  { id: 'grid', label: 'Diagonal Grid', swatch: '#231719' },
-  { id: 'cream', label: 'Cream Pop', swatch: '#F3F7F0' },
-  { id: 'berry', label: 'Berry Aura', swatch: '#A93F55' },
+  { id: 'liquid', label: 'Coolors Wave', swatch: '#4890AD' },
+  { id: 'grid', label: 'Crimson Cyber', swatch: '#E63946' },
+  { id: 'cream', label: 'Sakura Sky', swatch: '#FF4D8D' },
+  { id: 'berry', label: 'Synthwave', swatch: '#FF007F' },
 ];
 
 export interface AnimeEntry {
@@ -111,8 +111,8 @@ export const LEVELS: LevelConfig[] = [
     subtitle: 'Popular Classics',
     description: 'Beloved modern hits and must-watch series.',
     badge: 'LVL 2',
-    color: '#F3F7F0',
-    accent: '#8C5E58',
+    color: '#4890AD',
+    accent: '#356E85',
   },
   {
     id: 'twoYear',
@@ -120,8 +120,8 @@ export const LEVELS: LevelConfig[] = [
     subtitle: 'A Bit Niche',
     description: 'Acclaimed cult classics and seasoned fan favorites.',
     badge: 'LVL 3',
-    color: '#F2545B',
-    accent: '#C93A40',
+    color: '#4890AD',
+    accent: '#356E85',
   },
   {
     id: 'veteran',
@@ -129,8 +129,8 @@ export const LEVELS: LevelConfig[] = [
     subtitle: 'Cult & Niche',
     description: 'Stylish, cerebral, and offbeat anime gems.',
     badge: 'LVL 4',
-    color: '#8C5E58',
-    accent: '#68443F',
+    color: '#4890AD',
+    accent: '#356E85',
   },
   {
     id: 'dieHard',
@@ -138,8 +138,8 @@ export const LEVELS: LevelConfig[] = [
     subtitle: 'Deep Niche',
     description: 'Avant-garde masterpieces & true connoisseur territory.',
     badge: 'LVL 5',
-    color: '#A93F55',
-    accent: '#7D2C3D',
+    color: '#4890AD',
+    accent: '#356E85',
   },
 ];
 

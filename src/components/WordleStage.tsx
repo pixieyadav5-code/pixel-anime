@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { ArrowDown, ArrowUp, Check, HelpCircle } from 'lucide-react';
+import { Check, HelpCircle } from 'lucide-react';
 import { AnimeEntry } from '../types';
 import { drawPixelateStage } from '../utils/pixelCanvas';
 
@@ -87,23 +87,45 @@ export const WordleStage: React.FC<WordleStageProps> = ({
             <span>UNLOCKED CLUES</span>
           </div>
           <div className="clue-badges-row">
-            <span className="clue-badge is-unlocked">
-              PIXEL CLUE #{stage}
-            </span>
-            <span className={`clue-badge ${guesses.length >= 1 || roundStatus !== 'guessing' ? 'is-unlocked' : ''}`}>
+            <span className="clue-badge is-unlocked">PIXEL CLUE #{stage}</span>
+            <span
+              className={`clue-badge ${
+                guesses.length >= 1 || roundStatus !== 'guessing' ? 'is-unlocked' : ''
+              }`}
+            >
               {guesses.length >= 1 || roundStatus !== 'guessing'
                 ? `STARTS WITH: "${targetAnime.titleEnglish[0].toUpperCase()}"`
                 : 'STARTS WITH: ? (Guess 1)'}
             </span>
-            <span className={`clue-badge ${guesses.length >= 2 || roundStatus !== 'guessing' ? 'is-unlocked' : ''}`}>
+            <span
+              className={`clue-badge ${
+                guesses.length >= 2 || roundStatus !== 'guessing' ? 'is-unlocked' : ''
+              }`}
+            >
               {guesses.length >= 2 || roundStatus !== 'guessing'
                 ? `GENRE: ${targetAnime.genres[0] || 'Anime'}`
                 : 'GENRE: ? (Guess 2)'}
             </span>
-            <span className={`clue-badge ${guesses.length >= 3 || roundStatus !== 'guessing' ? 'is-unlocked' : ''}`}>
+            <span
+              className={`clue-badge ${
+                guesses.length >= 3 || roundStatus !== 'guessing' ? 'is-unlocked' : ''
+              }`}
+            >
               {guesses.length >= 3 || roundStatus !== 'guessing'
                 ? `YEAR: ${targetAnime.year || 'N/A'}`
                 : 'YEAR: ? (Guess 3)'}
+            </span>
+          </div>
+
+          <div className="clue-color-legend">
+            <span className="legend-item">
+              <span className="legend-dot dot-correct" /> Exact Match
+            </span>
+            <span className="legend-item">
+              <span className="legend-dot dot-present" /> Close / Partial
+            </span>
+            <span className="legend-item">
+              <span className="legend-dot dot-miss" /> No Match
             </span>
           </div>
         </div>
@@ -114,12 +136,12 @@ export const WordleStage: React.FC<WordleStageProps> = ({
           <span>ANIME GUESS</span>
           <span>YEAR</span>
           <span>GENRES</span>
-          <span>LENGTH</span>
+          <span>TITLE LENGTH</span>
         </div>
 
         {guesses.length === 0 ? (
           <div className="wordle-empty">
-            Type an anime below! Every guess gives Year, Genre &amp; Length clues + sharpens the pixel preview.
+            Pick an anime below! Green = Exact, Coral = Close/Partial, Gray = No Match.
           </div>
         ) : (
           guesses.map((g) => {
@@ -145,23 +167,29 @@ export const WordleStage: React.FC<WordleStageProps> = ({
 
                 <span
                   className={`wordle-cell ${
-                    yearExact ? 'cell-green' : yearClose ? 'cell-amber' : 'cell-dark'
+                    yearExact ? 'cell-exact' : yearClose ? 'cell-amber' : 'cell-gray'
                   }`}
                 >
-                  <span>{gYear || '—'}</span>
-                  {!yearExact && targetYear > 0 && gYear > 0 && (
-                    gYear < targetYear ? <ArrowUp size={13} /> : <ArrowDown size={13} />
-                  )}
-                  {yearExact && <Check size={13} />}
+                  <span>
+                    {yearExact ? (
+                      <>
+                        {gYear} <Check size={13} style={{ display: 'inline' }} />
+                      </>
+                    ) : targetYear > 0 && gYear > 0 ? (
+                      `${gYear} (${gYear < targetYear ? 'Newer ▲' : 'Older ▼'})`
+                    ) : (
+                      gYear || '—'
+                    )}
+                  </span>
                 </span>
 
                 <span
                   className={`wordle-cell cell-genres ${
                     genresExact
-                      ? 'cell-green'
+                      ? 'cell-exact'
                       : sharedGenres.length > 0
                         ? 'cell-amber'
-                        : 'cell-dark'
+                        : 'cell-gray'
                   }`}
                 >
                   {g.genres.slice(0, 2).join(', ') || '—'}
@@ -169,12 +197,14 @@ export const WordleStage: React.FC<WordleStageProps> = ({
 
                 <span
                   className={`wordle-cell ${
-                    lenExact ? 'cell-green' : lenClose ? 'cell-amber' : 'cell-dark'
+                    lenExact ? 'cell-exact' : lenClose ? 'cell-amber' : 'cell-gray'
                   }`}
                 >
-                  <span>{gLen} ch</span>
-                  {!lenExact && (gLen < targetLen ? <ArrowUp size={13} /> : <ArrowDown size={13} />)}
-                  {lenExact && <Check size={13} />}
+                  <span>
+                    {lenExact
+                      ? `${gLen} ✓`
+                      : `${gLen} (${gLen < targetLen ? 'Longer ▲' : 'Shorter ▼'})`}
+                  </span>
                 </span>
               </div>
             );

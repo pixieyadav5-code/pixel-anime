@@ -1,0 +1,136 @@
+/* Experimental Full-Palette Themes (Background + UI Accents) */
+
+/* 1. Crimson Cyber (Obsidian Grid + Crimson / Navy / Gold) */
+.theme-grid {
+  --ink: #12090b;
+  --card: #fffaf7;
+  --yellow: #e63946;
+  --cyan: #1d3557;
+  --pink: #ffb703;
+}
+
+.theme-grid .halftone-bg {
+  background-color: #0d090a;
+}
+
+.theme-grid .bg-grid-mesh {
+  background-image:
+    linear-gradient(rgba(230, 57, 70, 0.2) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 183, 3, 0.14) 1px, transparent 1px);
+}
+
+.theme-grid .bg-bottom-glow {
+  background: radial-gradient(
+    ellipse 85% 48% at 50% 105%,
+    rgba(230, 57, 70, 0.58) 0%,
+    rgba(29, 53, 87, 0.42) 52%,
+    transparent 82%
+  );
+}
+
+.theme-grid .level-card-top {
+  background-color: #e63946 !important;
+}
+
+.theme-grid .seg-btn.is-active {
+  background: #1d3557;
+}
+
+.theme-grid .seg-btn.is-active-coral {
+  background: #e63946;
+}
+
+.theme-grid .hero-title {
+  color: #f1faee;
+  text-shadow: 3px 3px 0 #e63946, 6px 6px 0 #1d3557;
+}
+
+.theme-grid .hero-accent {
+  color: #ffb703;
+  text-shadow: 3px 3px 0 #e63946, 6px 6px 0 #0d090a;
+}
+
+/* 2. Sakura Sky (Blush & Sky Halftone + Sakura Rose + Cobalt + Peach) */
+.theme-cream {
+  --ink: #1e1b2e;
+  --card: #fffafc;
+  --yellow: #ff4d8d;
+  --cyan: #2563eb;
+  --pink: #fb923c;
+}
+
+.theme-cream .halftone-bg {
+  background-color: #fff0f5;
+  background-image:
+    radial-gradient(#ff4d8d30 2px, transparent 2px),
+    linear-gradient(135deg, #ffd6e7 0%, #e0f2fe 55%, #ffedd5 100%);
+  background-size: 22px 22px, 100% 100%;
+}
+
+.theme-cream .level-card-top {
+  background-color: #ff4d8d !important;
+}
+
+.theme-cream .seg-btn.is-active {
+  background: #2563eb;
+}
+
+.theme-cream .seg-btn.is-active-coral,
+.theme-cream .theme-toggle-fab {
+  background: #ff4d8d;
+  color: #fff;
+}
+
+.theme-cream .sound-toggle-fab {
+  background: #fb923c;
+  color: #1e1b2e;
+}
+
+.theme-cream .hero-title {
+  color: #1e1b2e;
+  text-shadow: 3px 3px 0 #93c5fd, 6px 6px 0 #ff4d8d;
+}
+
+.theme-cream .hero-accent {
+  color: #ff4d8d;
+  text-shadow: 3px 3px 0 #2563eb, 6px 6px 0 #1e1b2e;
+}
+
+/* 3. Synthwave (Deep Violet + Magenta + Electric Amber) */
+.theme-berry {
+  --ink: #1a0b2e;
+  --card: #fff8fc;
+  --yellow: #ff007f;
+  --cyan: #7b2cbf;
+  --pink: #ffbe0b;
+}
+
+.theme-berry .halftone-bg {
+  background-color: #170829;
+  background-image:
+    radial-gradient(rgba(255, 0, 127, 0.28) 2.2px, transparent 2.2px),
+    radial-gradient(circle at 50% 35%, rgba(123, 44, 191, 0.65), rgba(23, 8, 41, 0.96) 75%);
+  background-size: 24px 24px, 100% 100%;
+}
+
+.theme-berry .level-card-top {
+  background-color: #ffbe0b !important;
+}
+
+.theme-berry .seg-btn.is-active {
+  background: #7b2cbf;
+}
+
+.theme-berry .seg-btn.is-active-coral {
+  background: #ff007f;
+}
+
+.theme-berry .hero-title {
+  color: #ffffff;
+  text-shadow: 3px 3px 0 #ff007f, 6px 6px 0 #7b2cbf;
+}
+
+.theme-berry .hero-accent {
+  color: #ffbe0b;
+  text-shadow: 3px 3px 0 #ff007f, 6px 6px 0 #1a0b2e;
+}

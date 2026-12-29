@@ -11,6 +11,164 @@ input,
   padding-bottom: max(64px, calc(56px + env(safe-area-inset-bottom)));
 }
 
+/* Fill desktop height cleanly & bold Syne weights */
+@media (min-width: 841px) {
+  .level-screen {
+    min-height: calc(100vh - 80px);
+    justify-content: center;
+    gap: 14px;
+    padding-bottom: 10px;
+  }
+
+  .levels-grid-5 .level-card-body {
+    padding: 14px 16px 12px;
+  }
+
+  .manga-viewport {
+    max-width: calc(58vh * 16 / 9);
+  }
+}
+
+.hero-title,
+.level-name,
+.reveal-title,
+.rank-grade,
+.mode-tab-title {
+  font-weight: 800;
+}
+
+/* Clean Uncluttered Start Menu */
+.menu-topbar {
+  width: 100%;
+  max-width: 1020px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.menu-topbar .hero-kicker {
+  margin-bottom: 0;
+}
+
+.menu-topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-topbar-mini {
+  padding: 6px 11px;
+  font-size: 0.74rem;
+  background: #4890ad;
+  color: #f3f7f0;
+}
+
+.btn-stats-mini {
+  background: #8c5e58;
+}
+
+.hero-banner-clean {
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+.hero-banner-clean .hero-title {
+  margin-bottom: 0;
+}
+
+.clean-controls-card {
+  width: 100%;
+  max-width: 1020px;
+  background: var(--card);
+  border: var(--border);
+  border-radius: 18px;
+  padding: 12px 16px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.clean-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.segmented-toggle {
+  display: inline-flex;
+  flex-wrap: wrap;
+  background: #e9efe5;
+  border: 2.5px solid var(--ink);
+  border-radius: 12px;
+  padding: 3px;
+  gap: 3px;
+}
+
+.seg-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border: none;
+  background: transparent;
+  color: var(--ink);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.76rem;
+  font-weight: 800;
+  padding: 7px 12px;
+  border-radius: 9px;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.seg-btn.is-active {
+  background: #4890ad;
+  color: #f3f7f0;
+}
+
+.seg-btn.is-active-coral {
+  background: #f2545b;
+  color: #f3f7f0;
+}
+
+/* Clue Deduction Simplified Colors & Legend */
+.clue-color-legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 10px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.74rem;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.dot-miss {
+  background: #d5dcd2;
+}
+
+.cell-exact {
+  background: #22c55e;
+  color: #f3f7f0;
+}
+
+.cell-gray {
+  background: #d5dcd2;
+  color: #231719;
+}
+
 @media (max-width: 640px) {
   .app-shell {
     padding: max(10px, env(safe-area-inset-top)) 10px max(72px, calc(64px + env(safe-area-inset-bottom)));
@@ -36,6 +194,20 @@ input,
   .hero-subtitle {
     font-size: 0.86rem;
     line-height: 1.35;
+  }
+
+  .menu-topbar {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .clean-controls-card {
+    padding: 10px;
+  }
+
+  .seg-btn {
+    font-size: 0.68rem;
+    padding: 6px 8px;
   }
 
   .playstyle-bar {

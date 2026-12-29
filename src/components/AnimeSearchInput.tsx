@@ -30,14 +30,17 @@ export const AnimeSearchInput: React.FC<AnimeSearchInputProps> = ({
     return allAnime
       .filter((entry) => !excludedIds.includes(entry.id))
       .filter((entry) => {
-        const haystacks = [
-          entry.titleEnglish,
-          entry.titleRomaji,
-          ...entry.synonyms,
-        ];
-        return haystacks.some((h) => h.toLowerCase().includes(q));
+        const eng = entry.titleEnglish.toLowerCase();
+        const rom = entry.titleRomaji.toLowerCase();
+        return eng.startsWith(q) || rom.startsWith(q);
       })
-      .slice(0, 7);
+      .sort((a, b) => {
+        const aEng = a.titleEnglish.toLowerCase().startsWith(q) ? 0 : 1;
+        const bEng = b.titleEnglish.toLowerCase().startsWith(q) ? 0 : 1;
+        if (aEng !== bEng) return aEng - bEng;
+        return a.titleEnglish.localeCompare(b.titleEnglish);
+      })
+      .slice(0, 8);
   }, [allAnime, query, excludedIds]);
 
   useEffect(() => {
